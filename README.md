@@ -46,7 +46,7 @@ Se implementó una cola genérica (`Queue<T>`) utilizando nodos enlazados.
 
 ---
 
-## 🛠️ Instalación de la librería
+##  Instalación de la librería
 
 cd umg.edu.gt.data-structure.queue  
 mvn clean install
